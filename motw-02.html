@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arsenal 2-2 Man City: the chances against the moments | Pitch in Numbers</title>
+<meta name="description" content="Match of the Week #02. Arsenal had six big chances to City's one, but City led twice. How Arsenal pressed, how they were caught at 48' and what the xG says.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23012B1D'/%3E%3Cg transform='translate(14 13) scale(.105) skewX(-20)'%3E%3Cpath d='M 95 0 H 255 A 85 85 0 0 1 255 170 H 95 V 112 H 250 A 27 27 0 0 0 250 58 H 95 Z' fill='%23EEF3EF'/%3E%3Cpath d='M 95 112 H 175 V 300 H 95 Z' fill='%23EEF3EF'/%3E%3Crect x='-5' y='32' width='22' height='26' fill='%2301B36C'/%3E%3Crect x='25' y='16' width='22' height='42' fill='%2301B36C'/%3E%3Crect x='55' y='0' width='22' height='58' fill='%2301B36C'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--forest:#012B1D;--deep:#011F15;--jungle:#01B36C;--peach:#FEB192;--ivory:#EEF3EF;--sage:#8DB5A2;--grid:rgba(238,243,239,.14);--red:#FF5A4E;
+        --sans:'Inter Tight','Helvetica Neue',Arial,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--forest);color:var(--ivory);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  a:focus-visible{outline:2px solid var(--peach);outline-offset:3px}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:1px solid var(--grid)}
+  nav a{text-decoration:none}
+  nav a:hover{color:var(--peach)}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  header.article{padding:56px 0 36px;border-bottom:1px solid var(--grid)}
+  .kicker{color:var(--peach)}
+  h1{font-weight:600;font-size:clamp(34px,5vw,54px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 18px;text-wrap:balance}
+  .dek{font-size:20px;color:var(--sage);max-width:60ch}
+  .meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;color:var(--sage)}
+  .score{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
+  .score div{border-top:1px solid var(--grid);padding-top:10px;min-width:120px}
+  .score b{display:block;font-size:34px;font-weight:500;color:var(--peach);letter-spacing:-.02em}
+  .score span{color:var(--sage)}
+  .red{display:inline-flex;align-items:center;gap:10px;margin-top:22px}
+  .red i{width:12px;height:16px;background:var(--red);display:inline-block}
+  section.step{padding:44px 0;border-bottom:1px solid var(--grid)}
+  section.step h2{font-weight:500;font-size:26px;letter-spacing:-.02em;margin:8px 0 12px}
+  section.step p{font-size:18px;max-width:62ch;margin-bottom:18px}
+  figure img{width:100%;height:auto;display:block;border:1px solid var(--grid)}
+  figcaption{color:var(--sage);margin-top:10px}
+  .share{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:40px 0}
+  .share a{display:flex;justify-content:space-between;padding:16px 18px;border:1px solid var(--grid);text-decoration:none}
+  .share a:hover{background:var(--deep);color:var(--peach)}
+  .share a.primary{background:var(--peach);color:var(--forest);border-color:var(--peach)}
+  .notes{color:var(--sage);font-size:15px;padding:28px 0 56px}
+  .notes p{margin-bottom:8px;max-width:70ch}
+  footer{border-top:1px solid var(--grid);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 28px;color:var(--sage)}
+  @media (max-width:600px){.share{grid-template-columns:1fr}.dek{font-size:18px}section.step p{font-size:17px}}
+
+  /* match of the week, native */
+  .lp.mw{border-color:rgba(0,255,133,.4);background:rgba(20,0,24,.55)}
+  .lp.mw .lp-arrow{color:#00FF85}
+  .mw-body{border-top:1px solid rgba(0,255,133,.2)}
+  .mw-lede{padding:28px 20px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .mw-lede h3{font-weight:600;font-size:clamp(24px,2.6vw,36px);line-height:1.12;letter-spacing:-.025em;max-width:24ch;text-wrap:balance}
+  .mw-lede p{margin-top:14px;opacity:.85;display:flex;align-items:center;gap:10px}
+  .rc{width:10px;height:14px;background:#FF5A4E;display:inline-block;flex:none}
+  .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+  .kpis div{border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
+  .kpis b{display:block;font-size:clamp(26px,3vw,40px);font-weight:500;color:#FEB192;letter-spacing:-.02em;line-height:1.1}
+  .kpis span{opacity:.7}
+  .mw-row{display:grid;grid-template-columns:1fr 2fr;border-bottom:1px solid rgba(255,255,255,.1)}
+  .mw-text{padding:28px 20px}
+  .mw-text h4,.mw-take h4{font-weight:500;font-size:24px;letter-spacing:-.02em;margin:8px 0 10px}
+  .mw-text p{opacity:.85;max-width:38ch}
+  .k{color:#FEB192}
+  .mw-fig{padding:24px 20px;border-left:1px solid rgba(255,255,255,.1);min-width:0}
+  .mw-fig svg{width:100%;height:auto;display:block}
+  .mw-fig .ax{font:11px var(--mono);fill:rgba(238,243,239,.55)}
+  .mw-fig .lab{font:600 13px var(--sans)}
+  .mw-fig figcaption{opacity:.6;margin-top:10px}
+  .periods{display:grid;gap:10px}
+  .pr{display:grid;grid-template-columns:64px 1fr;align-items:center;gap:12px}
+  .pr > span{opacity:.75}
+  .bars{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center}
+  .bars i{display:block;height:14px;border-radius:1px}
+  .bars b{font:500 13px var(--mono);font-variant-numeric:tabular-nums;text-align:right;min-width:3.2em}
+  .bars b.m{opacity:.55}
+  i.lv{background:#3EEA9C} i.mv{background:rgba(217,207,220,.5);height:8px}
+  .pr.calm i.lv{background:#8DB5A2}
+  .sw{display:inline-block;width:10px;height:10px;margin:0 6px 0 10px;vertical-align:-1px}
+  .sw:first-child{margin-left:0}
+  .maps{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .maps span{display:block;opacity:.75;margin-bottom:8px}
+  .players{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:center}
+  .players div{border:1px solid rgba(255,255,255,.15);padding:16px}
+  .players b{display:block;font-size:32px;font-weight:500;color:#3EEA9C;margin:6px 0;letter-spacing:-.02em}
+  .players div + div b{color:#FEB192}
+  .players span{opacity:.75}
+  .mw-take{padding:28px 20px}
+  .mw-take p{font-size:19px;max-width:62ch;margin-top:10px}
+  .mw-take .q{color:#FEB192}
+  .mw-take a{color:inherit}
+  .mw-take .src{font-size:12px;opacity:.6}
+  @media (max-width:760px){
+    .mw-row{grid-template-columns:1fr}
+    .mw-fig{border-left:0;border-top:1px solid rgba(255,255,255,.1)}
+    .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .maps{grid-template-columns:1fr}
+  }
+
+  .mw-body{border:1px solid rgba(0,255,133,.3);background:rgba(20,0,24,.35);margin-top:32px}
+.tac{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:6px}.tac img{width:100%;height:auto;display:block;border:1px solid var(--grid)}@media(max-width:700px){.tac{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="mono" aria-label="Main">
+  <a href="index.html">← Pitch in Numbers</a>
+  <a href="index.html#pl">Premier League <span style="color:var(--sage)">[02]</span></a>
+</nav>
+
+<main class="wrap">
+  <header class="article">
+    <span class="mono kicker">Match of the Week #02 · Premier League · Matchweek 12 · Emirates Stadium, 29 Nov 2026</span>
+    <h1>Arsenal 2-2 Man City</h1>
+    <div class="meta mono"><span>By Gerasimos Galanos</span><span>Data: FotMob</span></div>
+  </header>
+  <div class="mw-body">
+      <div class="mw-lede">
+        <h3>Arsenal won the chances. City won the moments.</h3>
+        <p>City led twice, Arsenal came back twice. Timber's 83rd-minute equaliser from a corner kept Arsenal six points clear at the top.</p>
+        <div class="kpis">
+          <div><b>1.92</b><span class="mono">xG Arsenal</span></div>
+          <div><b>1.10</b><span class="mono">xG Man City</span></div>
+          <div><b>13–15</b><span class="mono">Shots</span></div>
+          <div><b>6–1</b><span class="mono">Big chances</span></div>
+        </div>
+      </div>
+
+      <div class="mw-row">
+        <div class="mw-text"><span class="mono k">01 / The xG race</span><h4>Behind twice, level twice</h4>
+          <p>City's two goals came from 0.48 xG combined: Haaland at 34' and Fernández at 48'. Arsenal needed six big chances to score twice, and one of those came from a corner.</p></div>
+        <figure class="mw-fig"><svg viewBox="0 0 640 330" role="img" aria-label="Cumulative xG: Arsenal 2.00, Man City 1.09"><line x1="34" x2="520.0" y1="240.8" y2="240.8" stroke="rgba(255,255,255,.1)"/><text x="26" y="244.8" text-anchor="end" class="ax">0.5</text><line x1="34" x2="520.0" y1="181.6" y2="181.6" stroke="rgba(255,255,255,.1)"/><text x="26" y="185.6" text-anchor="end" class="ax">1</text><line x1="34" x2="520.0" y1="122.4" y2="122.4" stroke="rgba(255,255,255,.1)"/><text x="26" y="126.4" text-anchor="end" class="ax">1.5</text><line x1="34" x2="520.0" y1="63.2" y2="63.2" stroke="rgba(255,255,255,.1)"/><text x="26" y="67.2" text-anchor="end" class="ax">2</text><text x="34.0" y="322" text-anchor="middle" class="ax">0'</text><text x="110.7" y="322" text-anchor="middle" class="ax">15'</text><text x="187.5" y="322" text-anchor="middle" class="ax">30'</text><text x="264.2" y="322" text-anchor="middle" class="ax">45'</text><text x="340.9" y="322" text-anchor="middle" class="ax">60'</text><text x="417.7" y="322" text-anchor="middle" class="ax">75'</text><text x="494.4" y="322" text-anchor="middle" class="ax">90'</text><line x1="264.2" x2="264.2" y1="16" y2="300" stroke="rgba(255,255,255,.25)" stroke-dasharray="3 5"/><polyline points="34.0,300.0 110.7,300.0 110.7,278.7 110.7,278.7 110.7,272.8 136.3,272.8 136.3,270.4 223.3,270.4 223.3,259.7 238.6,259.7 238.6,210.0 340.9,210.0 340.9,206.5 356.3,206.5 356.3,170.9 356.3,170.9 356.3,140.2 371.6,140.2 371.6,134.2 387.0,134.2 387.0,82.1 433.0,82.1 433.0,79.8 458.6,79.8 458.6,65.6 484.2,65.6 484.2,63.2 520.0,63.2" fill="none" stroke="#00FF85" stroke-width="3"/><text x="528.0" y="59.2" class="lab" fill="#00FF85">Arsenal</text><circle cx="238.6" cy="210.0" r="6" fill="#FEB192" stroke="#1a0020" stroke-width="2"><title>40' Kai Havertz (0.42 xG)</title></circle><circle cx="458.6" cy="65.6" r="6" fill="#FEB192" stroke="#1a0020" stroke-width="2"><title>83' Jurriën Timber (0.12 xG)</title></circle><polyline points="34.0,300.0 172.1,300.0 172.1,296.4 192.6,296.4 192.6,291.7 197.7,291.7 197.7,284.6 197.7,284.6 197.7,281.1 207.9,281.1 207.9,245.5 259.1,245.5 259.1,240.8 264.2,240.8 264.2,238.4 279.6,238.4 279.6,217.1 294.9,217.1 294.9,213.6 300.0,213.6 300.0,210.0 310.3,210.0 310.3,202.9 412.6,202.9 412.6,201.7 494.4,201.7 494.4,198.2 494.4,198.2 494.4,186.3 494.4,186.3 494.4,170.9 520.0,170.9" fill="none" stroke="#D9CFDC" stroke-width="3"/><text x="528.0" y="166.9" class="lab" fill="#D9CFDC">Man City</text><circle cx="207.9" cy="245.5" r="6" fill="#FEB192" stroke="#1a0020" stroke-width="2"><title>34' Erling Haaland (0.30 xG)</title></circle><circle cx="279.6" cy="217.1" r="6" fill="#FEB192" stroke="#1a0020" stroke-width="2"><title>48' Enzo Fernández (0.18 xG)</title></circle></svg><figcaption class="mono">Cumulative xG, summed shot by shot · peach dots = goals · hover for details</figcaption></figure>
+      </div>
+
+      <div class="mw-row">
+        <div class="mw-text"><span class="mono k">02 / The spell</span><h4>1.08 xG in 15 minutes, no goal</h4>
+          <p>Arsenal's best spell came between 60' and 75', just after Gyökeres and Eze came on: five shots, a header off the post and a big chance wide. Nothing went in until the corner at 83'.</p></div>
+        <figure class="mw-fig"><div class="periods"><div class="pr"><span class="mono">0–15</span><div class="bars"><i class="lv" style="width:0.0%"></i><b>0.00</b><i class="mv" style="width:0.0%"></i><b class="m">0.00</b></div></div><div class="pr"><span class="mono">15–30</span><div class="bars"><i class="lv" style="width:12.6%"></i><b>0.25</b><i class="mv" style="width:1.5%"></i><b class="m">0.03</b></div></div><div class="pr"><span class="mono">30–45</span><div class="bars"><i class="lv" style="width:25.8%"></i><b>0.51</b><i class="mv" style="width:24.7%"></i><b class="m">0.49</b></div></div><div class="pr"><span class="mono">45–60</span><div class="bars"><i class="lv" style="width:0.0%"></i><b>0.00</b><i class="mv" style="width:15.2%"></i><b class="m">0.30</b></div></div><div class="pr"><span class="mono">60–75</span><div class="bars"><i class="lv" style="width:54.5%"></i><b>1.08</b><i class="mv" style="width:0.5%"></i><b class="m">0.01</b></div></div><div class="pr"><span class="mono">75–90+</span><div class="bars"><i class="lv" style="width:8.1%"></i><b>0.16</b><i class="mv" style="width:13.1%"></i><b class="m">0.26</b></div></div></div><figcaption class="mono"><i class="sw lv"></i>Arsenal <i class="sw mv"></i>Man City · xG per 15 minutes</figcaption></figure>
+      </div>
+
+      <div class="mw-row">
+        <div class="mw-text"><span class="mono k">03 / Evidence</span><h4>Where the chances came from</h4>
+          <p>Arsenal's biggest chances all came close to goal. City shot more, but only one of their 15 shots was a big chance.</p></div>
+        <figure class="mw-fig maps">
+          <div><span class="mono">Arsenal · 13 shots</span><svg viewBox="0 0 408 216" role="img" aria-label="ARS shot map"><rect x="0" y="4" width="408" height="212" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none"/><rect x="83.04" y="4" width="241.92" height="99.0" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none"/><rect x="149.04" y="4" width="109.92" height="33.0" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none"/><line x1="182.04" x2="225.96" y1="3" y2="3" stroke="#EEF3EF" stroke-width="3"/><circle cx="204" cy="70" r="2" fill="rgba(255,255,255,.5)"/><path d="M 160.2 103.0 A 54.9 54.9 0 0 0 247.8 103.0" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none"/><circle cx="164.4" cy="22.6" r="13.1" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>15' Jurriën Timber: 0.18 xG</title></circle><circle cx="130.2" cy="46.0" r="9.3" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>15' Noni Madueke: 0.05 xG</title></circle><circle cx="123.6" cy="151.0" r="7.9" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>20' Noni Madueke: 0.02 xG</title></circle><circle cx="141.6" cy="47.2" r="10.7" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>37' Kai Havertz: 0.09 xG</title></circle><circle cx="105.0" cy="103.0" r="8.4" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>60' Noni Madueke: 0.03 xG</title></circle><circle cx="207.0" cy="47.8" r="15.7" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>63' Viktor Gyökeres: 0.30 xG (post)</title></circle><circle cx="163.2" cy="29.8" r="14.9" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>63' Jurriën Timber: 0.26 xG</title></circle><circle cx="131.4" cy="48.4" r="9.3" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>66' Kai Havertz: 0.05 xG</title></circle><circle cx="206.4" cy="58.6" r="18.2" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>69' Viktor Gyökeres: 0.44 xG</title></circle><circle cx="219.0" cy="154.0" r="7.9" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>78' Bruno Guimarães: 0.02 xG</title></circle><circle cx="285.0" cy="87.4" r="7.9" fill="#3EEA9C" fill-opacity="0.45" stroke="#3EEA9C" stroke-width="2"><title>88' Piero Hincapié: 0.02 xG</title></circle><circle cx="210.0" cy="32.8" r="17.9" fill="#FEB192" stroke="#1a0020" stroke-width="2"><title>40' Kai Havertz: 0.42 xG (goal)</title></circle><circle cx="177.6" cy="8.8" r="11.6" fill="#FEB192" stroke="#1a0020" stroke-width="2"><title>83' Jurriën Timber: 0.12 xG (goal)</title></circle></svg></div>
+          <div><span class="mono">Man City · 15 shots</span><svg viewBox="0 0 408 216" role="img" aria-label="MCI shot map"><rect x="0" y="4" width="408" height="212" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none"/><rect x="83.04" y="4" width="241.92" height="99.0" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none"/><rect x="149.04" y="4" width="109.92" height="33.0" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none"/><line x1="182.04" x2="225.96" y1="3" y2="3" stroke="#EEF3EF" stroke-width="3"/><circle cx="204" cy="70" r="2" fill="rgba(255,255,255,.5)"/><path d="M 160.2 103.0 A 54.9 54.9 0 0 0 247.8 103.0" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none"/><circle cx="181.8" cy="71.8" r="8.4" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>27' Erling Haaland: 0.03 xG</title></circle><circle cx="283.2" cy="88.0" r="8.9" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>31' Jérémy Doku: 0.04 xG</title></circle><circle cx="122.4" cy="69.4" r="9.7" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>32' Enzo Fernández: 0.06 xG</title></circle><circle cx="178.2" cy="58.6" r="8.4" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>32' Joško Gvardiol: 0.03 xG</title></circle><circle cx="244.8" cy="150.4" r="8.9" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>44' Erling Haaland: 0.04 xG</title></circle><circle cx="248.4" cy="55.6" r="7.9" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>45' Joško Gvardiol: 0.02 xG</title></circle><circle cx="141.6" cy="156.4" r="8.4" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>51' Elliot Anderson: 0.03 xG</title></circle><circle cx="156.0" cy="161.2" r="8.4" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>52' Enzo Fernández: 0.03 xG</title></circle><circle cx="126.6" cy="95.2" r="9.7" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>54' Iliman Ndiaye: 0.06 xG</title></circle><circle cx="121.8" cy="131.2" r="7.3" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>74' Ayyoub Bouaddi: 0.01 xG</title></circle><circle cx="295.2" cy="154.0" r="8.4" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>90' Elliot Anderson: 0.03 xG</title></circle><circle cx="143.4" cy="60.4" r="11.0" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>90' Erling Haaland: 0.10 xG</title></circle><circle cx="226.2" cy="35.2" r="11.9" fill="#D9CFDC" fill-opacity="0.45" stroke="#D9CFDC" stroke-width="2"><title>90' Joško Gvardiol: 0.13 xG</title></circle><circle cx="230.4" cy="64.6" r="15.7" fill="#FEB192" stroke="#1a0020" stroke-width="2"><title>34' Erling Haaland: 0.30 xG (goal)</title></circle><circle cx="255.6" cy="45.4" r="13.1" fill="#FEB192" stroke="#1a0020" stroke-width="2"><title>48' Enzo Fernández: 0.18 xG (goal)</title></circle></svg></div>
+        </figure>
+      </div>
+
+      <div class="mw-row">
+        <div class="mw-text"><span class="mono k">04 / Tactics</span><h4>Aggressive without the ball, exposed when they lost it</h4>
+          <p>Arsenal pressed man-for-man from the first minute. At 48' they lost the ball high, with too many players ahead of it, and City needed one carry and one pass.</p></div>
+        <figure class="mw-fig tac">
+          <img src="motw02-1.jpg" alt="How Arsenal press City: man-for-man pairings" loading="lazy">
+          <img src="motw02-2.jpg" alt="City's 48th-minute goal in three frames" loading="lazy">
+          <img src="motw02-3.jpg" alt="Arsenal shot map: six big chances, two goals" loading="lazy">
+          <img src="motw02-4.jpg" alt="My take" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="mw-row">
+        <div class="mw-text"><span class="mono k">05 / Player spotlight</span><h4>Off the bench, on the post</h4>
+          <p>Gyökeres had the best chances of the match in under 30 minutes. Timber scored the one that counted.</p></div>
+        <div class="mw-fig players">
+          <div><span class="mono">Viktor Gyökeres</span><b>0 goals</b><span class="mono">2 shots · 0.74 xG</span></div>
+          <div><span class="mono">Jurriën Timber</span><b>1 goal</b><span class="mono">3 shots · 0.56 xG</span></div>
+        </div>
+      </div>
+
+      <div class="mw-take">
+        <span class="mono k">My take</span>
+        <p>Arsenal's man-for-man press did its job: City had one big chance all game, Arsenal had six. But the same aggression left space behind, and City needed only two moments.</p>
+        <p class="q">Was the press worth the risk? <a href="https://www.instagram.com/pitchinnumbers/">Tell me on Instagram</a> or <a href="https://x.com/pitchinnumbers_">X</a>.</p>
+        <p class="mono src">Data: FotMob · Charts built from shot-level data · Positions in the tactics slides are approximate, from the broadcast</p>
+      </div>
+    </div>
+
+  <div class="share mono">
+    <a class="primary" href="https://www.instagram.com/pitchinnumbers/">Discuss on Instagram <span>↗</span></a>
+    <a href="https://x.com/pitchinnumbers_">Discuss on X <span>↗</span></a>
+  </div>
+  <p class="mono" style="color:var(--sage);padding-bottom:48px">Previous: <a href="motw-01.html">Match of the Week #01 · Liverpool 4-0 Man United</a></p>
+</main>
+
+<footer class="mono">
+  <span>© 2026 Gerasimos Galanos</span>
+  <a href="index.html">Back to Pitch in Numbers</a>
+</footer>
+</body>
+</html>
